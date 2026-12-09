@@ -1,0 +1,1 @@
+function calculate({w,h,ct,pad}){if(!Number.isFinite(w)||!Number.isFinite(h)||!Number.isFinite(ct)||!Number.isFinite(pad)||w<=0||h<=0||ct<=0||pad<0)throw new Error('invalid');const cell=2.54/ct,sw=w*cell,sh=h*cell,cw=sw+2*pad,ch=sh+2*pad;const up=x=>Math.ceil(x*2)/2;return {cell,sw,sh,cw,ch,cutW:up(cw),cutH:up(ch),total:w*h};}module.exports={calculate};
